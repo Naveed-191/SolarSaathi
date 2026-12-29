@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#7f47cd"
+backgroundColor = "#f9f9fb"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#0d0d12"
+font = "Figtree:https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap, sans-serif"
+
+[server]
+headless = false
+
+[client]
+toolbarMode = "minimal"
