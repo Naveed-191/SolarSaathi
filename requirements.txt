@@ -1,0 +1,15 @@
+# pip install -r requirements.txt   (app + API)
+azure-ai-projects>=2.3.0
+azure-identity
+# openai 3.x breaks azure-ai-projects - keep below 3
+openai<3
+azure-ai-contentunderstanding
+azure-cognitiveservices-speech
+streamlit>=1.55
+fastapi
+uvicorn
+mcp>=1.10,<2
+httpx
+psycopg2-binary
+python-dotenv
+reportlab
