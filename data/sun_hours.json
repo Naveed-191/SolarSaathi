@@ -1,0 +1,11 @@
+{
+  "_note": "Approximate average peak sun hours per day (sample values for the project). The MCP server will try live data first and use these as fallback.",
+  "rahim yar khan": {"sun_hours": 5.8, "lat": 28.42, "lon": 70.30},
+  "bahawalpur":     {"sun_hours": 5.8, "lat": 29.40, "lon": 71.68},
+  "multan":         {"sun_hours": 5.6, "lat": 30.20, "lon": 71.47},
+  "karachi":        {"sun_hours": 5.5, "lat": 24.86, "lon": 67.01},
+  "lahore":         {"sun_hours": 5.0, "lat": 31.55, "lon": 74.34},
+  "islamabad":      {"sun_hours": 4.8, "lat": 33.68, "lon": 73.05},
+  "peshawar":       {"sun_hours": 5.0, "lat": 34.01, "lon": 71.58},
+  "quetta":         {"sun_hours": 6.0, "lat": 30.18, "lon": 66.99}
+}

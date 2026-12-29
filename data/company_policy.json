@@ -1,0 +1,17 @@
+{
+  "_note": "Same values as 01_Pricing_and_Sizing_Policy.pdf. Function tools read this file.",
+  "loss_factor": 0.80,
+  "panel_watt": 585,
+  "min_system_kw": 3,
+  "max_home_system_kw": 15,
+  "structure_wiring_per_kw": 25000,
+  "installation_per_kw": 8000,
+  "net_metering_fee": 60000,
+  "tariff_per_unit": 60,
+  "solar_coverage": 0.90,
+  "battery_kwh_per_6kw": {"hybrid": 5, "off-grid": 10},
+  "discount_10kw_plus": 0.03,
+  "installment_down_payment": 0.30,
+  "installment_markup_per_year": 0.15,
+  "installment_months": [12, 24, 36]
+}

@@ -1,0 +1,12 @@
+[
+  {"category": "panel",    "name": "SunMax 585W",         "capacity": "585W",  "price": 17500,  "in_stock": true},
+  {"category": "panel",    "name": "SunMax 450W",         "capacity": "450W",  "price": 13000,  "in_stock": true},
+  {"category": "inverter", "name": "GridLink 6kW",        "capacity": "6kW",   "price": 150000, "in_stock": true,  "type": "on-grid"},
+  {"category": "inverter", "name": "GridLink 10kW",       "capacity": "10kW",  "price": 230000, "in_stock": true,  "type": "on-grid"},
+  {"category": "inverter", "name": "GridLink 15kW",       "capacity": "15kW",  "price": 320000, "in_stock": false, "type": "on-grid"},
+  {"category": "inverter", "name": "VoltMax 6kW Hybrid",  "capacity": "6kW",   "price": 210000, "in_stock": true,  "type": "hybrid"},
+  {"category": "inverter", "name": "VoltMax 10kW Hybrid", "capacity": "10kW",  "price": 320000, "in_stock": true,  "type": "hybrid"},
+  {"category": "inverter", "name": "VoltMax 15kW Hybrid", "capacity": "15kW",  "price": 430000, "in_stock": true,  "type": "hybrid"},
+  {"category": "battery",  "name": "PowerCell 5kWh",      "capacity": "5kWh",  "price": 280000, "in_stock": true},
+  {"category": "battery",  "name": "PowerCell 10kWh",     "capacity": "10kWh", "price": 520000, "in_stock": true}
+]
